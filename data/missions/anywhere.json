@@ -1,0 +1,106 @@
+{
+ "id": "anywhere",
+ "n": 6,
+ "title": "Salesforce wherever you work",
+ "pillar": "Anywhere you work",
+ "roles": [
+  "field",
+  "leader",
+  "ops"
+ ],
+ "minutes": 2,
+ "badgeName": "No more tab-switching",
+ "chrome": "your-firm.lightning.force.com",
+ "then": {
+  "quote": "Salesforce was one more tab to live in. Updating a deal meant opening it, editing and saving, field by field.",
+  "measure": {
+   "big": "6",
+   "short": "~6 clicks",
+   "label": "clicks to open, edit and save two fields on a deal",
+   "note": "Counted by our team in a Salesforce demo org."
+  }
+ },
+ "mission": "Update a deal in plain English from the Agentforce panel. Then see where else Salesforce shows up.",
+ "steps": [
+  {
+   "img": "assets/missions/anywhere/01.webp",
+   "title": "Agentforce sits beside your work",
+   "body": "Open the panel from any page. Tell it what to change.",
+   "hotspot": {
+    "x": 73.4,
+    "y": 86.8,
+    "w": 25.6,
+    "h": 8
+   },
+   "type": "Update the Brookhaven - Hilltop Program Renewal opportunity: move the close date to December 18, 2026 and set the next step to Send revised pricing to Dana."
+  },
+  {
+   "img": "assets/missions/anywhere/02.webp",
+   "title": "It confirms before writing",
+   "body": "You see the exact record and values first. Click <b>Confirm</b>.",
+   "hotspot": {
+    "x": 76.4,
+    "y": 66,
+    "w": 6.2,
+    "h": 3.8
+   }
+  },
+  {
+   "img": "assets/missions/anywhere/03.webp",
+   "title": "Updated",
+   "body": "No edit screen, no hunting for fields. Next, the same idea, outside Salesforce.",
+   "hotspot": {
+    "x": 76.2,
+    "y": 64.6,
+    "w": 21,
+    "h": 9
+   }
+  }
+ ],
+ "result": {
+  "headline": "Salesforce comes to you, <span class=\"gtext\">with your permissions.</span>",
+  "meaning": [
+   "<b>Slackforce</b>: Salesforce inside Slack, with live dashboards and tools in chat.",
+   "<b>ChatGPTforce</b>: meeting prep, pipeline updates and voice updates from ChatGPT.",
+   "<b>Copilotforce</b>: deal health and meeting prep in Microsoft Copilot, Word and PowerPoint.",
+   "Every surface carries your identity, permissions and governance."
+  ],
+  "need": [
+   {
+    "name": "Slackforce",
+    "status": "ga"
+   },
+   {
+    "name": "ChatGPTforce (Salesforce in ChatGPT)",
+    "status": "ga"
+   },
+   {
+    "name": "Copilotforce (Salesforce in Microsoft Copilot)",
+    "status": "preview"
+   },
+   {
+    "name": "Sales Cloud in Teams",
+    "status": "pilot"
+   },
+   {
+    "name": "Salesforce MCP Server",
+    "status": "soon"
+   }
+  ],
+  "note": "Legal teams: Legora, the legal AI platform, is an AIforce partner. Lawyers can review accounts and update opportunities from inside Legora.",
+  "sources": [
+   {
+    "label": "AIforce",
+    "url": "https://www.salesforce.com/artificial-intelligence/"
+   },
+   {
+    "label": "ChatGPTforce announcement",
+    "url": "https://www.salesforce.com/news/press-releases/2026/12/02/chatgptforce-announcement/"
+   },
+   {
+    "label": "Copilotforce announcement",
+    "url": "https://www.salesforce.com/news/stories/copilotforce-announcement/"
+   }
+  ]
+ }
+}

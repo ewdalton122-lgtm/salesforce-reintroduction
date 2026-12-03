@@ -1,0 +1,185 @@
+{
+ "id": "setup",
+ "n": 1,
+ "title": "Change your org by asking",
+ "pillar": "Just ask",
+ "roles": [
+  "admin",
+  "leader"
+ ],
+ "minutes": 2,
+ "badgeName": "Admin, without the maze",
+ "badge": "assets/brand/agentforce_icon.png",
+ "chrome": "your-firm.my.salesforce.com/lightning/setup",
+ "then": {
+  "quote": "Setup is a maze. I need an admin or a consultant for every little change.",
+  "measure": {
+   "big": "10",
+   "short": "~10 screens",
+   "label": "screens in the classic path: the four-step field wizard, page layouts, then the validation rule editor",
+   "note": "Counted by our team in a Salesforce demo org."
+  },
+  "img": "assets/missions/setup/90.webp",
+  "caption": "The classic New Custom Field wizard: step 1 of 4"
+ },
+ "mission": "Add a <b>Client Tier</b> field to every account and make it required for big clients. No wizard, no clicking through Object Manager.",
+ "steps": [
+  {
+   "img": "assets/missions/setup/01.webp",
+   "title": "Setup now starts with a question",
+   "body": "Setup opens with a prompt box. Describe what you need in plain English.",
+   "hotspot": {
+    "x": 30.4,
+    "y": 27.8,
+    "w": 55.6,
+    "h": 8.2
+   },
+   "type": "Create a picklist field called Client Tier on Account with the values Enterprise, Growth, and Emerging. Add it to the Account page layout.",
+   "hotLabel": "Type your request"
+  },
+  {
+   "img": "assets/missions/setup/02.webp",
+   "title": "Send it",
+   "body": "No Object Manager, no field wizard, no page layout editor.",
+   "hotspot": {
+    "x": 83.4,
+    "y": 32.4,
+    "w": 3.2,
+    "h": 4.6
+   }
+  },
+  {
+   "img": "assets/missions/setup/03.webp",
+   "title": "Agentforce gets to work",
+   "body": "It reviews your org and plans the change.",
+   "hotspot": {
+    "x": 22.2,
+    "y": 79,
+    "w": 19.5,
+    "h": 5
+   }
+  },
+  {
+   "img": "assets/missions/setup/04.webp",
+   "title": "It asks what a good admin would ask",
+   "body": "Who should see the new field? Pick an option. For now, skip it.",
+   "hotspot": {
+    "x": 23.6,
+    "y": 67.6,
+    "w": 22,
+    "h": 3.6
+   },
+   "why": "Security stays in your hands. Agentforce doesn't open access you didn't ask for."
+  },
+  {
+   "img": "assets/missions/setup/05.webp",
+   "title": "Review the proposal, then approve",
+   "body": "You see exactly what will change before anything happens. Click <b>Confirm</b>.",
+   "hotspot": {
+    "x": 22.4,
+    "y": 80.8,
+    "w": 6.2,
+    "h": 4.2
+   },
+   "why": "Nothing changes without your approval."
+  },
+  {
+   "img": "assets/missions/setup/06.webp",
+   "title": "Done. Field created and on the layout.",
+   "body": "It also suggests sensible next steps. Now add a rule: make the field required for big accounts.",
+   "hotspot": {
+    "x": 73.4,
+    "y": 85.4,
+    "w": 25.6,
+    "h": 8.2
+   },
+   "type": "Create a validation rule on Account that requires Client Tier when Annual Revenue is greater than 10 million."
+  },
+  {
+   "img": "assets/missions/setup/07.webp",
+   "title": "One-click suggestions",
+   "body": "It needs a rule name, so take the suggested one.",
+   "hotspot": {
+    "x": 74.6,
+    "y": 79.4,
+    "w": 18,
+    "h": 4.4
+   }
+  },
+  {
+   "img": "assets/missions/setup/08.webp",
+   "title": "It wrote the formula for you",
+   "body": "The formula, the error message and the description are all drafted. Click <b>Confirm</b>.",
+   "hotspot": {
+    "x": 76.4,
+    "y": 62,
+    "w": 6.2,
+    "h": 3.8
+   }
+  },
+  {
+   "img": "assets/missions/setup/09.webp",
+   "title": "It catches its own mistake",
+   "body": "Picklists need <code>TEXT()</code> inside <code>ISBLANK</code>. Agentforce spotted that and proposes a fix.",
+   "hotspot": {
+    "x": 74.6,
+    "y": 78,
+    "w": 15,
+    "h": 3.4
+   },
+   "why": "It explains the problem in plain language and doesn't just fail."
+  },
+  {
+   "img": "assets/missions/setup/10.webp",
+   "title": "Rule saved",
+   "body": "The corrected rule is live, with the next steps already suggested.",
+   "hotspot": {
+    "x": 62,
+    "y": 20.2,
+    "w": 5.4,
+    "h": 3
+   }
+  },
+  {
+   "img": "assets/missions/setup/11.webp",
+   "title": "Every change is on the record",
+   "body": "The Setup Audit Trail logs both changes, with an <b>AI Agent</b> column showing the Setup agent made them.",
+   "hotspot": {
+    "x": 87.8,
+    "y": 39.6,
+    "w": 8.8,
+    "h": 10
+   },
+   "why": "Full accountability for compliance teams, partners and clients."
+  }
+ ],
+ "result": {
+  "headline": "A field and a rule, <span class=\"gtext\">just by asking.</span>",
+  "meaning": [
+   "Day-2 changes (a new status, a new field, a new rule) no longer wait in a consultant queue.",
+   "A small operations team can run Salesforce confidently.",
+   "You approve every change, and every change is logged."
+  ],
+  "need": [
+   {
+    "name": "Setup with Agentforce",
+    "status": "ga"
+   },
+   {
+    "name": "Data 360 enabled (a prerequisite)",
+    "status": "ga"
+   }
+  ],
+  "note": "Setup actions don't consume Agentforce credits. Help and navigation use minimal Data 360 credits.",
+  "sources": [
+   {
+    "label": "Setup with Agentforce is generally available",
+    "url": "https://admin.salesforce.com/blog/2026/setup-with-agentforce-is-generally-available"
+   },
+   {
+    "label": "Salesforce Help: Setup with Agentforce",
+    "url": "https://help.salesforce.com/s/articleView?language=en_US&id=xcloud.setup_agentforce_overview.htm&type=5"
+   }
+  ]
+ }
+}

@@ -1,0 +1,152 @@
+{
+ "missions": [
+  {
+   "id": "setup",
+   "n": 1,
+   "title": "Change your org by asking",
+   "pillar": "Just ask",
+   "roles": [
+    "admin",
+    "leader"
+   ],
+   "minutes": 2,
+   "badgeName": "Admin, without the maze",
+   "kind": null,
+   "quote": "Setup is a maze. I need an admin or a consultant for every little change.",
+   "mission": "Add a <b>Client Tier</b> field to every account and make it required for big clients. No wizard, no clicking through Object Manager.",
+   "thumb": "assets/missions/setup/01.webp"
+  },
+  {
+   "id": "agent",
+   "n": 2,
+   "title": "Build an agent by describing it",
+   "pillar": "Agents that work",
+   "roles": [
+    "admin",
+    "leader",
+    "ops"
+   ],
+   "minutes": 3,
+   "badgeName": "Agent architect",
+   "kind": null,
+   "quote": "Bots were rigid, took months to build, and broke the moment a client went off script.",
+   "mission": "Create a <b>24/7 client intake agent</b> that answers questions, qualifies new inquiries, creates leads and books consultations.",
+   "thumb": "assets/missions/agent/01.webp"
+  },
+  {
+   "id": "jobready",
+   "n": 3,
+   "title": "Hire a job-ready agent",
+   "pillar": "Agents that work",
+   "roles": [
+    "ops",
+    "leader"
+   ],
+   "minutes": 2,
+   "badgeName": "First hire: an agent",
+   "kind": null,
+   "quote": "Everything had to be custom-built. Even simple service requests needed a project.",
+   "mission": "Watch a live service agent handle a real client request end to end, then see the job-ready agents you can hire.",
+   "thumb": "assets/missions/jobready/01.webp"
+  },
+  {
+   "id": "coworker",
+   "n": 4,
+   "title": "Meet your AI coworker",
+   "pillar": "Agents that work",
+   "roles": [
+    "leader",
+    "field",
+    "ops"
+   ],
+   "minutes": 2,
+   "badgeName": "Week, planned",
+   "kind": null,
+   "quote": "Too many clicks to find anything. I spent Monday mornings building my own to-do list from reports.",
+   "mission": "Ask for a plan for your week across every open deal, plus a drafted follow-up email.",
+   "thumb": "assets/missions/coworker/01.webp"
+  },
+  {
+   "id": "voice",
+   "n": 5,
+   "title": "Just say it",
+   "pillar": "Just say it",
+   "roles": [
+    "field",
+    "ops"
+   ],
+   "minutes": 2,
+   "badgeName": "Hands-free",
+   "kind": "voice",
+   "quote": "Nobody updates the CRM from the road. Notes live in people's heads until Friday.",
+   "mission": "Get briefed before a client visit and dictate your notes after it, without typing a word.",
+   "thumb": null
+  },
+  {
+   "id": "anywhere",
+   "n": 6,
+   "title": "Salesforce wherever you work",
+   "pillar": "Anywhere you work",
+   "roles": [
+    "field",
+    "leader",
+    "ops"
+   ],
+   "minutes": 2,
+   "badgeName": "No more tab-switching",
+   "kind": null,
+   "quote": "Salesforce was one more tab to live in. Updating a deal meant opening it, editing and saving, field by field.",
+   "mission": "Update a deal in plain English from the Agentforce panel. Then see where else Salesforce shows up.",
+   "thumb": "assets/missions/anywhere/01.webp"
+  },
+  {
+   "id": "bridget",
+   "n": 7,
+   "title": "Reach apps with no API",
+   "pillar": "Agents that work",
+   "roles": [
+    "ops",
+    "admin"
+   ],
+   "minutes": 2,
+   "badgeName": "Swivel-chair retired",
+   "kind": "concept",
+   "quote": "Integration projects never end. Half our back office is people re-keying data into systems with no API.",
+   "mission": "Watch Bridget, the headless systems integration agent, learn a legacy app, run the task and heal itself when the screen changes.",
+   "thumb": null
+  },
+  {
+   "id": "data",
+   "n": 8,
+   "title": "One view of every client",
+   "pillar": "Anywhere you work",
+   "roles": [
+    "leader",
+    "field",
+    "ops"
+   ],
+   "minutes": 2,
+   "badgeName": "Client 360",
+   "kind": null,
+   "quote": "Our client data lived in ten systems. Before a meeting I'd open five tabs and still miss something.",
+   "mission": "See client data flowing into Data 360, then get a complete meeting brief in one ask.",
+   "thumb": "assets/missions/data/01.webp"
+  },
+  {
+   "id": "insights",
+   "n": 9,
+   "title": "Just ask your data",
+   "pillar": "Just ask",
+   "roles": [
+    "leader",
+    "ops"
+   ],
+   "minutes": 2,
+   "badgeName": "Analyst on call",
+   "kind": null,
+   "quote": "Reports needed a specialist. By the time the dashboard was built, the question had changed.",
+   "mission": "Ask which clients carry the most pipeline and the most open service risk, in one question.",
+   "thumb": "assets/missions/insights/01.webp"
+  }
+ ]
+}

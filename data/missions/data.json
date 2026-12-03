@@ -1,0 +1,95 @@
+{
+ "id": "data",
+ "n": 8,
+ "title": "One view of every client",
+ "pillar": "Anywhere you work",
+ "roles": [
+  "leader",
+  "field",
+  "ops"
+ ],
+ "minutes": 2,
+ "badgeName": "Client 360",
+ "chrome": "your-firm.lightning.force.com/data-360",
+ "then": {
+  "quote": "Our client data lived in ten systems. Before a meeting I'd open five tabs and still miss something.",
+  "measure": {
+   "big": "5",
+   "short": "5 tabs",
+   "label": "tabs to prep for one client meeting: account, deals, cases, emails, notes",
+   "note": "Counted by our team in a Salesforce demo org."
+  }
+ },
+ "mission": "See client data flowing into Data 360, then get a complete meeting brief in one ask.",
+ "steps": [
+  {
+   "img": "assets/missions/data/01.webp",
+   "title": "Data 360 brings it together",
+   "body": "Live data streams from CRM (and from warehouses like Snowflake via Zero Copy) refresh automatically.",
+   "hotspot": {
+    "x": 8,
+    "y": 60.4,
+    "w": 75,
+    "h": 3.8
+   }
+  },
+  {
+   "img": "assets/missions/data/02.webp",
+   "title": "Ask for a briefing",
+   "body": "Coworker pulls deals, cases, contacts and activity together.",
+   "hotspot": {
+    "x": 33.4,
+    "y": 53.4,
+    "w": 33,
+    "h": 3.6
+   }
+  },
+  {
+   "img": "assets/missions/data/03.webp",
+   "title": "Risks surface on their own",
+   "body": "Two critical cases are still open. That's exactly what you need to know before you walk in.",
+   "hotspot": {
+    "x": 32.2,
+    "y": 48.6,
+    "w": 55.4,
+    "h": 4
+   }
+  },
+  {
+   "img": "assets/missions/data/04.webp",
+   "title": "It even connects the dots",
+   "body": "Talking point 3: the fee schedule this client asked the <b>service agent</b> for this morning (mission 3). One platform, one memory.",
+   "hotspot": {
+    "x": 32.2,
+    "y": 59.6,
+    "w": 55.4,
+    "h": 6.4
+   },
+   "why": "Agents, apps and analytics share the same client record."
+  }
+ ],
+ "result": {
+  "headline": "Every client, <span class=\"gtext\">one connected view.</span>",
+  "meaning": [
+   "Unify CRM, billing, practice-management and web data without copying it all (Zero Copy).",
+   "Every agent and every person works from the same, current picture.",
+   "Staffing firms like The Adecco Group use Data 360 to unify dozens of systems into one candidate and client view."
+  ],
+  "need": [
+   {
+    "name": "Data 360",
+    "status": "ga"
+   },
+   {
+    "name": "Zero Copy with Snowflake, AWS, Microsoft Fabric",
+    "status": "ga"
+   }
+  ],
+  "sources": [
+   {
+    "label": "AIforce",
+    "url": "https://www.salesforce.com/artificial-intelligence/"
+   }
+  ]
+ }
+}

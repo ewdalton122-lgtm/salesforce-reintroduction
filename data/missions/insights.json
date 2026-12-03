@@ -1,0 +1,94 @@
+{
+ "id": "insights",
+ "n": 9,
+ "title": "Just ask your data",
+ "pillar": "Just ask",
+ "roles": [
+  "leader",
+  "ops"
+ ],
+ "minutes": 2,
+ "badgeName": "Analyst on call",
+ "chrome": "your-firm.lightning.force.com/coworker",
+ "then": {
+  "quote": "Reports needed a specialist. By the time the dashboard was built, the question had changed.",
+  "measure": {
+   "big": "Days",
+   "short": "days",
+   "label": "to get a new cross-object report built by a specialist",
+   "note": "Common customer feedback."
+  }
+ },
+ "mission": "Ask which clients carry the most pipeline and the most open service risk, in one question.",
+ "steps": [
+  {
+   "img": "assets/missions/insights/01.webp",
+   "title": "One question, two objects, ranked",
+   "body": "Pipeline by account, with open cases and priority layered in. No report builder.",
+   "hotspot": {
+    "x": 32.2,
+    "y": 64.8,
+    "w": 55.4,
+    "h": 3.6
+   }
+  },
+  {
+   "img": "assets/missions/insights/02.webp",
+   "title": "Totals, and where the risk is",
+   "body": "$11.6M across 11 deals, and the account where pipeline and service risk collide.",
+   "hotspot": {
+    "x": 32.2,
+    "y": 64,
+    "w": 55.4,
+    "h": 3.6
+   }
+  },
+  {
+   "img": "assets/missions/insights/03.webp",
+   "title": "And the one action that matters",
+   "body": "A clear recommendation, linked to the cases behind it.",
+   "hotspot": {
+    "x": 32.2,
+    "y": 72.4,
+    "w": 55.4,
+    "h": 6.6
+   }
+  }
+ ],
+ "result": {
+  "headline": "Answers, not <span class=\"gtext\">report requests.</span>",
+  "meaning": [
+   "Leaders ask in plain language and get ranked, sourced answers.",
+   "<b>Tableau Next</b> adds governed agentic analytics, dashboards and semantic models.",
+   "<b>Slackbot</b> works as an always-on data analyst, right in Slack."
+  ],
+  "need": [
+   {
+    "name": "Agentforce Coworker",
+    "status": "ga"
+   },
+   {
+    "name": "Tableau Next",
+    "status": "ga"
+   },
+   {
+    "name": "Slackbot with Data 360 and Tableau Next MCP servers",
+    "status": "ga"
+   },
+   {
+    "name": "Tableau Agent in Tableau Cloud dashboards",
+    "status": "beta"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Tableau Next",
+    "url": "https://www.salesforce.com/analytics/tableau-next/"
+   },
+   {
+    "label": "Salesforce MCP servers in Slack",
+    "url": "https://www.salesforce.com/slack/new-mcp-servers-ai-data-in-slack/"
+   }
+  ]
+ }
+}

@@ -1,0 +1,107 @@
+{
+ "id": "coworker",
+ "n": 4,
+ "title": "Meet your AI coworker",
+ "pillar": "Agents that work",
+ "roles": [
+  "leader",
+  "field",
+  "ops"
+ ],
+ "minutes": 2,
+ "badgeName": "Week, planned",
+ "chrome": "your-firm.lightning.force.com/coworker",
+ "then": {
+  "quote": "Too many clicks to find anything. I spent Monday mornings building my own to-do list from reports.",
+  "measure": {
+   "big": "5+",
+   "short": "5+ reports",
+   "label": "reports and list views we needed to piece together the same picture",
+   "note": "Counted by our team in a Salesforce demo org."
+  }
+ },
+ "mission": "Ask for a plan for your week across every open deal, plus a drafted follow-up email.",
+ "steps": [
+  {
+   "img": "assets/missions/coworker/01.webp",
+   "title": "Click Ask, anywhere in Salesforce",
+   "body": "Agentforce Coworker can find, catch you up and plan. Ask for a plan.",
+   "hotspot": {
+    "x": 32.8,
+    "y": 48.2,
+    "w": 55.4,
+    "h": 14
+   },
+   "type": "Plan my week: which of my open opportunities need attention, why, and what should I do next on each? Then draft a follow-up email for the biggest one."
+  },
+  {
+   "img": "assets/missions/coworker/03.webp",
+   "title": "It shows its work",
+   "body": "Opportunities, events and tasks: it queries what it needs, with your permissions.",
+   "hotspot": {
+    "x": 32.6,
+    "y": 46.8,
+    "w": 55,
+    "h": 3.6
+   },
+   "why": "Coworker only sees what you're allowed to see."
+  },
+  {
+   "img": "assets/missions/coworker/04.webp",
+   "title": "A prioritized plan, with reasons",
+   "body": "Past-due close dates, overdue tasks, silent deals, each with a specific next action.",
+   "hotspot": {
+    "x": 32.2,
+    "y": 65.6,
+    "w": 54,
+    "h": 3.8
+   }
+  },
+  {
+   "img": "assets/missions/coworker/05.webp",
+   "title": "The email is already drafted",
+   "body": "Grounded in the deal's real history, ready for your edits.",
+   "hotspot": {
+    "x": 33.2,
+    "y": 45,
+    "w": 54.4,
+    "h": 4
+   }
+  },
+  {
+   "img": "assets/missions/coworker/06.webp",
+   "title": "And it offers to do the rest",
+   "body": "It offers to create the follow-up tasks or draft the other emails. One more yes.",
+   "hotspot": {
+    "x": 32.2,
+    "y": 77,
+    "w": 56.8,
+    "h": 3.8
+   }
+  }
+ ],
+ "result": {
+  "headline": "Monday-morning prep, <span class=\"gtext\">done in a minute.</span>",
+  "meaning": [
+   "Partners and leads get a prioritized week without running reports.",
+   "Every recommendation links to the real records behind it.",
+   "Drafts arrive grounded in your client history, ready for your voice."
+  ],
+  "need": [
+   {
+    "name": "Agentforce Coworker",
+    "status": "ga"
+   },
+   {
+    "name": "AI Skills in Coworker",
+    "status": "soon"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Agentforce Coworker",
+    "url": "https://www.salesforce.com/agentforce/coworker/"
+   }
+  ]
+ }
+}

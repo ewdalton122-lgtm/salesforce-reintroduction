@@ -1,0 +1,162 @@
+{
+ "id": "agent",
+ "n": 2,
+ "title": "Build an agent by describing it",
+ "pillar": "Agents that work",
+ "roles": [
+  "admin",
+  "leader",
+  "ops"
+ ],
+ "minutes": 3,
+ "badgeName": "Agent architect",
+ "chrome": "your-firm.lightning.force.com/agentforce-studio",
+ "then": {
+  "quote": "Bots were rigid, took months to build, and broke the moment a client went off script.",
+  "measure": {
+   "big": "Months",
+   "short": "months",
+   "label": "typical timeline we heard for scripted chatbot projects",
+   "note": "Common customer feedback about pre-Agentforce bots."
+  }
+ },
+ "mission": "Create a <b>24/7 client intake agent</b> that answers questions, qualifies new inquiries, creates leads and books consultations.",
+ "steps": [
+  {
+   "img": "assets/missions/agent/01.webp",
+   "title": "Welcome to Agentforce Studio",
+   "body": "Every agent in your org, plus tests, analytics and sessions, all in one place. Click <b>New Agent</b>.",
+   "hotspot": {
+    "x": 87.6,
+    "y": 14.6,
+    "w": 8,
+    "h": 3.6
+   }
+  },
+  {
+   "img": "assets/missions/agent/02.webp",
+   "title": "What do you want your agent to do?",
+   "body": "Describe the job, or start from a job-ready template below.",
+   "hotspot": {
+    "x": 29.7,
+    "y": 27.3,
+    "w": 39.6,
+    "h": 10.8
+   },
+   "type": "A 24/7 client intake agent for a professional services firm. It answers questions about our services, qualifies new client inquiries, checks for an existing account, creates a lead, and books a consultation. Hand off to a person for anything urgent or sensitive."
+  },
+  {
+   "img": "assets/missions/agent/03.webp",
+   "title": "Send it",
+   "body": "That's the whole spec.",
+   "hotspot": {
+    "x": 66.2,
+    "y": 34.6,
+    "w": 3.2,
+    "h": 4.8
+   }
+  },
+  {
+   "img": "assets/missions/agent/04.webp",
+   "title": "Name it",
+   "body": "Give it a name and a user record so you control exactly what it can access.",
+   "hotspot": {
+    "x": 71.2,
+    "y": 66.4,
+    "w": 6.6,
+    "h": 3.8
+   }
+  },
+  {
+   "img": "assets/missions/agent/05.webp",
+   "title": "Agent Optimizer takes the brief",
+   "body": "It reads your description and starts configuring subagents and actions.",
+   "hotspot": {
+    "x": 73.4,
+    "y": 84.6,
+    "w": 23.4,
+    "h": 3.8
+   }
+  },
+  {
+   "img": "assets/missions/agent/06.webp",
+   "title": "It proposes a design before building",
+   "body": "Routing, a services Q&A, qualification with an existing-client check, lead creation, booking and escalation. Approve the plan.",
+   "hotspot": {
+    "x": 72.4,
+    "y": 89.2,
+    "w": 25.8,
+    "h": 8
+   },
+   "type": "Looks right. Use placeholder stubs for the two custom actions, and use Salesforce Scheduler for booking. Go ahead and build it."
+  },
+  {
+   "img": "assets/missions/agent/07.webp",
+   "title": "Built, compiled and self-tested",
+   "body": "It ran a preview across every flow, found two gaps and fixed them. You review all 16 changes. Click <b>Accept All</b>.",
+   "hotspot": {
+    "x": 80.1,
+    "y": 83.8,
+    "w": 10.4,
+    "h": 3.8
+   },
+   "why": "A human reviews everything the AI built before it's saved."
+  },
+  {
+   "img": "assets/missions/agent/08.webp",
+   "title": "Your agent, visually",
+   "body": "Six subagents, routed from one entry point. Switch to the script view.",
+   "hotspot": {
+    "x": 68.4,
+    "y": 8.2,
+    "w": 2.8,
+    "h": 3.8
+   }
+  },
+  {
+   "img": "assets/missions/agent/09.webp",
+   "title": "And as Agent Script",
+   "body": "Readable, versionable script that combines AI reasoning with deterministic rules. Open source, too.",
+   "hotspot": {
+    "x": 78.4,
+    "y": 1.2,
+    "w": 9.6,
+    "h": 3.4
+   },
+   "why": "Business-readable logic your team can review, test and version like any other asset."
+  }
+ ],
+ "result": {
+  "headline": "From a paragraph to a <span class=\"gtext\">working agent design.</span>",
+  "meaning": [
+   "Stand up an intake, scheduling or FAQ agent in days instead of a quarter.",
+   "Your ops team describes the work, and Agentforce builds and tests it.",
+   "Already have an Einstein Bot? <b>Upgrade Agent</b> converts it in minutes."
+  ],
+  "need": [
+   {
+    "name": "Agentforce Builder and Agent Script",
+    "status": "ga"
+   },
+   {
+    "name": "Agent Optimizer",
+    "status": "ga"
+   },
+   {
+    "name": "Drafting Flows with Agentforce",
+    "status": "beta"
+   }
+  ],
+  "note": "In this demo, the two custom actions (service catalog and advisor matching) are stubs to be wired to your systems.",
+  "sources": [
+   {
+    "label": "Agent Script",
+    "url": "https://www.salesforce.com/agentforce/script/"
+   },
+   {
+    "label": "Dreamforce 2026 announcements",
+    "url": "https://www.salesforce.com/blog/dreamforce-2026-announcements/"
+   }
+  ]
+ }
+}

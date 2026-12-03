@@ -1,0 +1,109 @@
+{
+ "id": "jobready",
+ "n": 3,
+ "title": "Hire a job-ready agent",
+ "pillar": "Agents that work",
+ "roles": [
+  "ops",
+  "leader"
+ ],
+ "minutes": 2,
+ "badgeName": "First hire: an agent",
+ "chrome": "your-firm.lightning.force.com/agentforce-builder",
+ "then": {
+  "quote": "Everything had to be custom-built. Even simple service requests needed a project.",
+  "measure": {
+   "big": "24/7",
+   "short": "office hours only",
+   "label": "coverage clients now expect, on chat, email, voice and messaging",
+   "note": "Service hours were limited by staffing."
+  }
+ },
+ "mission": "Watch a live service agent handle a real client request end to end, then see the job-ready agents you can hire.",
+ "steps": [
+  {
+   "img": "assets/missions/jobready/01.webp",
+   "title": "Start from a job-ready template",
+   "body": "Service, scheduling, compliance, billing and approvals agents are ready to configure.",
+   "hotspot": {
+    "x": 38,
+    "y": 77.6,
+    "w": 5.6,
+    "h": 3.8
+   }
+  },
+  {
+   "img": "assets/missions/jobready/02.webp",
+   "title": "Test it live, the way a client would",
+   "body": "This service agent is running in our demo org. Ask it for a document.",
+   "hotspot": {
+    "x": 23.9,
+    "y": 80.6,
+    "w": 24.4,
+    "h": 8.8
+   },
+   "type": "Hi, can you send me a copy of our current fee schedule?"
+  },
+  {
+   "img": "assets/missions/jobready/03.webp",
+   "title": "It verifies who you are first",
+   "body": "On the right you can watch it reason and route, and its answer is checked as <b>grounded</b>.",
+   "hotspot": {
+    "x": 23.9,
+    "y": 80.6,
+    "w": 24.4,
+    "h": 8.8
+   },
+   "type": "Sure, it's dana.whitfield@brookhaven.example",
+   "why": "A transparent trace for every conversation, so you always know why the agent did what it did."
+  },
+  {
+   "img": "assets/missions/jobready/04.webp",
+   "title": "Resolved, with a request opened",
+   "body": "It identified the client, opened the request and confirmed when it will arrive. Every step is grounded.",
+   "hotspot": {
+    "x": 53.6,
+    "y": 83.6,
+    "w": 7.2,
+    "h": 3.6
+   }
+  }
+ ],
+ "result": {
+  "headline": "Service that never <span class=\"gtext\">clocks out.</span>",
+  "meaning": [
+   "Handle routine requests (documents, status, scheduling) around the clock.",
+   "<b>Fin</b>, now part of Salesforce, averages a 76% resolution rate across 30,000+ companies.",
+   "<b>Piper</b> qualifies and books inbound leads; customers deploy it in 45 days on average."
+  ],
+  "need": [
+   {
+    "name": "Fin, your customer agent",
+    "status": "ga"
+   },
+   {
+    "name": "Piper, your inbound pipe gen agent",
+    "status": "ga"
+   },
+   {
+    "name": "Agentforce Service Agent",
+    "status": "ga"
+   },
+   {
+    "name": "Hunter, your outbound sales agent",
+    "status": "soon"
+   }
+  ],
+  "note": "The demo shows an Agentforce service agent configured in our demo org.",
+  "sources": [
+   {
+    "label": "Job-ready agents",
+    "url": "https://www.salesforce.com/news/stories/agentforce-job-ready-ai-agents/"
+   },
+   {
+    "label": "Salesforce completes acquisition of Fin",
+    "url": "https://www.salesforce.com/news/press-releases/2026/09/10/salesforce-completes-acquisition-of-fin/"
+   }
+  ]
+ }
+}
